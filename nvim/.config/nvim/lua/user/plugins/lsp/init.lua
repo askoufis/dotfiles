@@ -23,7 +23,6 @@ return {
         'jsonls',
         'lua_ls',
         'mdx_analyzer',
-        'oxlint',
         'rust_analyzer',
         'ts_ls',
         'yamlls',
@@ -43,6 +42,7 @@ return {
       require('user.plugins.lsp.servers.lua_ls')
       vim.lsp.enable('mdx_analyzer')
       vim.lsp.enable('oxlint')
+      vim.lsp.enable('oxfmt')
       vim.lsp.enable('rust_analyzer')
       require('user.plugins.lsp.servers.ts_ls')
       require('user.plugins.lsp.servers.yamlls')
