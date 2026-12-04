@@ -41,7 +41,7 @@ return {
       require('user.plugins.lsp.servers.jsonls')
       require('user.plugins.lsp.servers.lua_ls')
       vim.lsp.enable('mdx_analyzer')
-      require('user.plugins.lsp.servers.oxfmt')
+      vim.lsp.enable('oxfmt')
       require('user.plugins.lsp.servers.oxlint')
       vim.lsp.enable('rust_analyzer')
       require('user.plugins.lsp.servers.ts_ls')
