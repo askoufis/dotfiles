@@ -15,6 +15,7 @@ Inspired by [ThePrimagen's dotfiles].
 - [delta]
 - [eza]
 - [bat]
+- [yq]: Optionally used for PNPM workspace parsing. Must be [the golang one](https://github.com/mikefarah/yq), not [the python one](https://github.com/kislyuk/yq).
 - [rust-analyzer]: Install with `rustup component add rust-analyzer`
 - [rustfmt]: Install with `rustup component add rustfmt`
 - [tree-sitter-cli]: For installing tree-sitter parsers
@@ -28,6 +29,7 @@ Inspired by [ThePrimagen's dotfiles].
 [delta]: https://github.com/dandavison/delta
 [eza]: https://github.com/eza-community/eza
 [bat]: https://github.com/sharkdp/bat
+[yq]: https://github.com/mikefarah/yq
 [rust-analyzer]: https://github.com/rust-lang/rust-analyzer
 [rustfmt]: https://github.com/rust-lang/rustfmt
 [tree-sitter-cli]: https://github.com/tree-sitter/tree-sitter/blob/master/crates/cli/README.md
