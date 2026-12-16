@@ -1,9 +1,6 @@
 # dotfiles
 
 My personal dotfiles.
-Inspired by [ThePrimagen's dotfiles].
-
-[theprimagen's dotfiles]: https://github.com/ThePrimeagen/.dotfiles
 
 ## Requirements
 
