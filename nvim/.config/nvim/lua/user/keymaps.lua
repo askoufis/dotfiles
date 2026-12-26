@@ -30,6 +30,11 @@ set_keymap('n', '<C-Right>', ':vertical resize +2<CR>')
 -- Make all windows (almost) equally high and wide
 set_keymap('n', '<leader>w', ':wincmd =<CR>')
 
+set_keymap('n', '<leader>n', function()
+  vim.cmd.nohlsearch()
+  vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace('nvim.multicursor'), 0, -1)
+end, { desc = 'Clear search highlights and multicursors' })
+
 -- Visual
 -- Stay in indent mode
 set_keymap('v', '<', '<gv')
