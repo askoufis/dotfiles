@@ -30,9 +30,6 @@ set_keymap('n', '<C-Right>', ':vertical resize +2<CR>')
 -- Make all windows (almost) equally high and wide
 set_keymap('n', '<leader>w', ':wincmd =<CR>')
 
--- Highlights
-set_keymap('n', '<leader>n', ':noh<CR>')
-
 -- Visual
 -- Stay in indent mode
 set_keymap('v', '<', '<gv')

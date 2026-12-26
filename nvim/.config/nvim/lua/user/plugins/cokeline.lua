@@ -16,8 +16,6 @@ return {
     local more_keys = {
       { '<S-h>', '<Plug>(cokeline-focus-prev)', noremap = false },
       { '<S-l>', '<Plug>(cokeline-focus-next)', noremap = false },
-      { '<leader>p', '<Plug>(cokeline-switch-prev)', noremap = false },
-      { '<leader>n', '<Plug>(cokeline-switch-next)', noremap = false },
       { '<leader>x', '<Plug>(cokeline-pick-close)', noremap = false },
     }
 
@@ -26,8 +24,8 @@ return {
     return keys
   end,
   opts = function()
-    local is_picking_focus = require('cokeline/mappings').is_picking_focus
-    local is_picking_close = require('cokeline/mappings').is_picking_close
+    local is_picking_focus = require('cokeline.mappings').is_picking_focus
+    local is_picking_close = require('cokeline.mappings').is_picking_close
     local get_hex = require('cokeline.hlgroups').get_hl_attr
     local moonfly_palette = require('moonfly').palette
 
